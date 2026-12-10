@@ -32,6 +32,8 @@ pushd "$install_dir"
  	ynh_hide_warnings ynh_exec_as_app npm run build
 popd
 
+chown -R :www-data "$install_dir/dist"
+
 #=================================================
 # END OF SCRIPT
 #=================================================
